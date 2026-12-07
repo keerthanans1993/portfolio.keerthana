@@ -430,13 +430,13 @@ export default function App() {
       <section id="talk" className="px-5 sm:px-6 md:px-10 lg:px-14 py-24 sm:py-32 border-t border-white/10">
         <Label>Let's talk</Label>
         <h2 className="text-4xl sm:text-6xl md:text-7xl uppercase tracking-wide font-normal" style={{ lineHeight: 0.8 }}>
-          Need more <Pixel>leads</Pixel>
+          Ready to build a <Pixel>brand</Pixel>
           <br />
-          that actually <Pixel>convert?</Pixel>
+          that actually <Pixel>sells?</Pixel>
         </h2>
         <p className="mt-8 max-w-xl text-white/70 leading-relaxed">
-          Open to freelance, contract or full-time roles in performance and digital marketing. Send me your current cost per lead
-          and I'll tell you where I'd start.
+          Open to freelance, contract or full-time work. Tell me where your business is stuck: positioning, website, ads,
+          follow-up or automation. I'll show you where I'd start.
         </p>
         <div className="mt-10 flex flex-wrap gap-3">
           <a href={WHATSAPP} target="_blank" rel="noreferrer" className="flex items-center gap-3 bg-red-500 hover:bg-red-400 transition-colors px-6 py-3 text-sm tracking-wider">
