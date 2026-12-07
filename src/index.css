@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+html { scroll-behavior: smooth; background: #000; }
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+.font-pixel { font-family: 'basis33', monospace; }
