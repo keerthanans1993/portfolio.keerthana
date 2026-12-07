@@ -121,7 +121,7 @@ export default function App() {
   return (
     <div className="relative w-full bg-black text-white">
       {/* ═════════ HERO (single locked viewport) ═════════ */}
-      <section className="relative h-screen w-full overflow-hidden">
+      <section className="relative min-h-screen lg:h-screen w-full overflow-hidden">
         <video
           className="absolute inset-0 h-full w-full object-cover lg:scale-[1.2]"
           src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260725_114042_d2ed2a89-f2fa-449b-9609-da456344257b.mp4"
@@ -131,7 +131,7 @@ export default function App() {
           playsInline
         />
 
-        <div className="relative z-10 flex h-full flex-col px-5 sm:px-6 md:px-10 lg:px-14">
+        <div className="relative z-10 flex min-h-screen lg:h-full flex-col px-5 sm:px-6 md:px-10 lg:px-14">
           {/* 1. Navbar */}
           <nav className="flex items-center justify-between py-6">
             <a href="#" aria-label="Home"><Logo /></a>
