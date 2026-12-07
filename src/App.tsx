@@ -175,8 +175,9 @@ export default function App() {
 
             <div>
               <Label>What I Do</Label>
-              <p className="text-sm text-white/90 leading-relaxed max-w-[220px]">
-                I turn ad budgets into booked demos, dealer enquiries and real sales conversations
+              <p className="text-sm text-white/90 leading-relaxed max-w-[260px]">
+                I build the whole growth engine: brand strategy, positioning, funnels, ads, websites and automation, so strangers
+                become customers
               </p>
             </div>
 
